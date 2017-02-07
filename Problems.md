@@ -31,5 +31,16 @@ catch (NoClassDefFoundError | ClassCastException | NoSuchFieldException | Illega
 **Ref:** [stackoverflow](http://stackoverflow.com/questions/20597584/how-to-limit-the-height-of-spinner-drop-down-view-in-android)
 
 #### 3. Some items in RecyclerView miss title and views
-**Solution:**
+**Solution:** Because Picasso load image asynchronously, it will use xml attribute for this image view (height: match-parent). We need to edit this attribute.
+```xml
+<ImageView
+    android:id="@+id/main_recycler_item_thumbnail"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:layout_centerVertical="true"
+    android:scaleType="centerCrop"
+    android:background="#32212121"
+    android:src="@drawable/tmp"/>
+```
 **Ref:**
