@@ -7,3 +7,5 @@
 #### 3. Use Singleton design pattern for [Retrofit](https://square.github.io/retrofit/) api client
 
 #### 4. Use [AVLoadingIndicatorView](https://github.com/81813780/AVLoadingIndicatorView) for beautyful loading animation
+
+#### 5. Load image asynchronously from URL using [Picasso](http://square.github.io/picasso/) library
