@@ -29,3 +29,7 @@ catch (NoClassDefFoundError | ClassCastException | NoSuchFieldException | Illega
 }
 ```
 **Ref:** [stackoverflow](http://stackoverflow.com/questions/20597584/how-to-limit-the-height-of-spinner-drop-down-view-in-android)
+
+#### 3. Some items in RecyclerView miss title and views
+**Solution:**
+**Ref:**
