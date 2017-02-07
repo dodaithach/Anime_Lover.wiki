@@ -12,4 +12,20 @@ card_view:cardCornerRadius="3dp"
 
 #### 2. Spinner dropdown fullscreen
 **Solution:**
+```java
+Spinner spinner = (Spinner) findViewById(R.id.spinner);
+try {
+    Field popup = Spinner.class.getDeclaredField("mPopup");
+    popup.setAccessible(true);
+
+    // Get private mPopup member variable and try cast to ListPopupWindow
+    android.widget.ListPopupWindow popupWindow = (android.widget.ListPopupWindow) popup.get(spinner);
+
+    // Set popupWindow height to 500px
+    popupWindow.setHeight(500);
+}
+catch (NoClassDefFoundError | ClassCastException | NoSuchFieldException | IllegalAccessException e) {
+   // silently fail...
+}
+```
 **Ref:** [stackoverflow](http://stackoverflow.com/questions/20597584/how-to-limit-the-height-of-spinner-drop-down-view-in-android)
