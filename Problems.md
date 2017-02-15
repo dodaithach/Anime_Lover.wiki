@@ -45,3 +45,4 @@ catch (NoClassDefFoundError | ClassCastException | NoSuchFieldException | Illega
 ```
 
 #### 4. Cannot play large videos
+**Solution:** Because the server I use to get video url points to a GoogleVideo repository, and this repository return a redirector url which VideoView can not play. I decide to build my own [Nodejs server](https://github.com/dodaithach/Anime_Lover_Server) to get video url.
