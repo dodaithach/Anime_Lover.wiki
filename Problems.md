@@ -46,3 +46,6 @@ catch (NoClassDefFoundError | ClassCastException | NoSuchFieldException | Illega
 
 #### 4. Cannot play large videos
 **Solution:** Because the server I use to get video url points to a GoogleVideo repository, and this repository return a redirector url which VideoView can not play. I decide to build my own [Nodejs server](https://github.com/dodaithach/Anime_Lover_Server) to get video url.
+
+#### 5. Get stuck with immersive mode
+**Describe:** System status bar and navigator auto show when I touch the screen (they must show when I swipe inward), and they they do not hide.
