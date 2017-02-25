@@ -49,4 +49,5 @@ catch (NoClassDefFoundError | ClassCastException | NoSuchFieldException | Illega
 
 #### 5. Get stuck with immersive mode
 **Describe:** System status bar and navigator auto show when I touch the screen (they must show when I swipe inward), and they they do not hide.
+
 **Solution:** The problem here is that I misunderstand some flags. After going through [Google Developer](https://developer.android.com/training/system-ui/immersive.html) and [DevBytes](https://www.youtube.com/watch?v=cBi8fjv90E4), I solve my problem.
